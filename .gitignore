@@ -1,0 +1,7 @@
+oceanquery_env/
+*.pyc
+__pycache__/
+.DS_Store
+*.envgit
+
+.env

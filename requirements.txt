@@ -1,0 +1,5 @@
+xarray
+dask
+psycopg2
+chromadb
+sentence-transformers
